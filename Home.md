@@ -13,5 +13,5 @@ Pac-Man, personnage emblématique de l’histoire du jeu vidéo, est un personna
 Vous avez 3 vies pour tenter d'obtenir le meilleure score possible.
 
 Voici les informations complémentaires concernant notre projet :
-Installation : 
-Implémentation :
+Installation : https://github.com/KvnOnWeb/pacman-for-firefox-os/wiki/Install
+
