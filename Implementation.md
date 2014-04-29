@@ -13,7 +13,7 @@ Pour gérer la gestuelle de l'utilisateur nous avons utilisé la gestion d'évé
 Nous avons utilisés une arborescence assez simple pour structurer notre application :
 * **JavaScript** : répertoire 'js'
     * **engine.js** : C'est le chef d'orchestre. Il gère le début, la relance et la fin du jeu.
-    * **ghost_color.js** : Représente les fantômes. Ceux-ci sont afficher à partir d'une image PNG.
+    * **ghost_color.js** : Représente les fantômes. Ceux-ci sont affichés à partir d'une image PNG.
     * **pacman.js** : Représente le héro PacMan. Celui-ci est dessiné.
 * **Images** : répertoire 'img'
 * **CSS** : répertoire 'css'
