@@ -8,6 +8,7 @@ Pacman revisité pour Firefox est le projet que vous trouvez ici.
 
 
 **Présentation**
+
 @KvnOnWeb et moi-même @TeliHub avons travaillé sur ce projet universitaire (MIAGE EVRY) en collaboration avec la fondation afin de développer pour Firefox OS.
 
 Notre professeur Didier Courtaud @Desiderius77 nous a encadré dans ce projet (ainsi que dans celui https://github.com/KvnOnWeb/EASTConvertor)
