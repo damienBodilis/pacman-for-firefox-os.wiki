@@ -1,0 +1,19 @@
+Vous trouverez dans cette partie les technologies et langages utilisés pour développer **pacman-for-firefox-os** ainsi que l'arborescence utilisée.
+
+**Langages & Outils**
+
+Les applications sous Firefox OS utilisent des technologies web pour fonctionner, nous avons donc utilisé les langages **HTML5**, **JavaScript** et **CSS**.
+
+Pour gérer la gestuelle de l'utilisateur nous avons utilisé la gestion d'événement du FrameWork **Hammer.js** notamment l'événement **drag**.
+
+[Hammer.js](https://github.com/EightMedia/jquery.hammer.js/)
+
+**Arborescence**
+
+Nous avons utilisés une arborescence assez simple pour structurer notre application :
+* **JavaScript** : répertoire 'js'
+    * **engine.js** : C'est le chef d'orchestre. Il gère le début, la relance et la fin du jeu.
+    * **ghost_color.js** : Représente les fantômes. Ceux-ci sont afficher à partir d'une image PNG.
+    * **pacman.js** : Représente le héro PacMan. Celui-ci est dessiné.
+* **Images** : répertoire 'img'
+* **CSS** : répertoire 'css'
