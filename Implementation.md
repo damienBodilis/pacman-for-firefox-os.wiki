@@ -20,6 +20,7 @@ Nous avons utilisés une arborescence assez simple pour structurer notre applica
         * Valeur **1** : Mur
         * Valeur **2** : Little food
         * Valeur **4** : Big food
+        * Valeur **5** : Barrière enclos fantôme
         * Valeur **7** : Fruit 
 * **Images** : répertoire 'img'
 * **CSS** : répertoire 'css'
