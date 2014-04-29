@@ -2,6 +2,10 @@ Welcome to the pacman-for-firefox-os wiki!
 
 Pacman revisité pour Firefox est le projet que vous trouvez ici.
 
+**Sommaire**
+* [Accueil](https://github.com/KvnOnWeb/pacman-for-firefox-os/wiki)
+* [Installation](https://github.com/KvnOnWeb/pacman-for-firefox-os/wiki/Install)
+
 @KvnOnWeb et moi-même @TeliHub avons travaillé sur ce projet universitaire (MIAGE EVRY) en collaboration avec la fondation afin de développer pour Firefox OS.
 
 Notre professeur Didier Courtaud @Desiderius77 nous a encadré dans ce projet (ainsi que dans celui https://github.com/KvnOnWeb/EASTConvertor)
