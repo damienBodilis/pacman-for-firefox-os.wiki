@@ -24,3 +24,5 @@ Nous avons utilisés une arborescence assez simple pour structurer notre applica
         * Valeur **7** : Fruit 
 * **Images** : répertoire 'img'
 * **CSS** : répertoire 'css'
+
+Comme vous pouvez le constater nous avons préféré découper notre application en plusieurs fichiers JavaScript pour pouvoir travailler plus facilement en équipe et pour une meilleure compréhension.
