@@ -15,5 +15,11 @@ Nous avons utilisés une arborescence assez simple pour structurer notre applica
     * **engine.js** : C'est le chef d'orchestre. Il gère le début, la relance et la fin du jeu.
     * **ghost_color.js** : Représente les fantômes. Ceux-ci sont affichés à partir d'une image PNG.
     * **pacman.js** : Représente le héro PacMan. Celui-ci est dessiné.
+    * **map.js** : Représente la carte de jeu. Contient un tableau nommé 'grid' :
+        * Valeur **0** : Chemin simple
+        * Valeur **1** : Mur
+        * Valeur **2** : Little food
+        * Valeur **4** : Big food
+        * Valeur **7** : Fruit 
 * **Images** : répertoire 'img'
 * **CSS** : répertoire 'css'
