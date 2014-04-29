@@ -4,7 +4,7 @@ Pacman revisité pour Firefox est le projet que vous trouvez ici.
 
 **Sommaire**
 * [Accueil](https://github.com/KvnOnWeb/pacman-for-firefox-os/wiki)
-* [Installation](https://github.com/KvnOnWeb/pacman-for-firefox-os/wiki/Install)
+* [Installation](https://github.com/KvnOnWeb/pacman-for-firefox-os/wiki/Installation)
 * [Implémentation](https://github.com/KvnOnWeb/pacman-for-firefox-os/wiki/Implementation)
 
 
