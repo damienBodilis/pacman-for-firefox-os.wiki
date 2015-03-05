@@ -1,9 +1,9 @@
 Bienvenue sur la partie Wiki du groupe de projet DLL composé de : 
 
 
-Edmond S.NADANE
-Damien BODILIS
-Guillaume COLLONGUES
+Edmond S.NADANE (@edmondsnadane)
+Damien BODILIS (@damienBodilis)
+Guillaume COLLONGUES (@bobyjoe91)
 
 
 -
