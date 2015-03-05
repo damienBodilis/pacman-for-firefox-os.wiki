@@ -1,4 +1,9 @@
-Welcome to the pacman-for-firefox-os wiki!
+Bienvenue sur la partie Wiki du groupe de projet DLL composé de : 
+
+
+Edmond S.NADANE
+Damien BODILIS
+Guillaume COLLONGUES
 
 
 -
