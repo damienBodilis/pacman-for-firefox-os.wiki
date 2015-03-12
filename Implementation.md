@@ -48,7 +48,6 @@ Ci après est présenté l’arborescence du projet  :
 
 
     * **map-generator.js** : Contient le code des différents niveaux du jeu ainsi qu'une ébauche de générateur; 
-
 Contient un tableau nommé 'grid' :
 
 
