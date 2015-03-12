@@ -74,8 +74,7 @@ Ci après est présenté l’arborescence du projet  :
     * ** storage ** : répertoire qui contient le fichier de paramétrage pour gestion du localstorage
 
 
-    * ** lib ** : contient des librairies, notamment jquery.hammer-full.min.js pour la gestion des mouvements sur 
-mobile
+    * ** lib ** : contient des librairies, notamment jquery.hammer-full.min.js pour la gestion des mouvements 
 
 
     * ** utils ** : différents éléments autre
