@@ -8,6 +8,10 @@ Les applications sous Firefox OS utilisent des technologies web pour fonctionner
 
 Pour gérer la gestuelle de l'utilisateur nous avons utilisé la gestion d'événement du FrameWork **Hammer.js** notamment l'événement **drag**.
 
+
+[Hammer.js](https://github.com/EightMedia/jquery.hammer.js/)
+
+
 **Canevas**
 
 
@@ -56,7 +60,6 @@ Nous avons utilisé le localStorage pour stocker :
 
 •La liste des 5 meilleurs scores
 
-[Hammer.js](https://github.com/EightMedia/jquery.hammer.js/)
 
 **Arborescence**
 
