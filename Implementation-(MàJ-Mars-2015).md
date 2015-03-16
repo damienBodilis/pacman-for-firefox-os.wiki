@@ -2,16 +2,9 @@
 
 Vous trouverez dans cette partie les technologies et langages utilisés pour développer **pacman-for-firefox-os** ainsi que l'arborescence utilisée.
 
-**Langages & Outils**
+**Langages**
 
 Les applications sous Firefox OS utilisent des technologies web pour fonctionner, nous avons donc utilisé les langages **HTML5**, **JavaScript** et **CSS**.
-
-Pour gérer la gestuelle de l'utilisateur nous avons utilisé la gestion d'événement du FrameWork **Hammer.js** notamment l'événement **drag**.
-
-
-[Hammer.js](https://github.com/EightMedia/jquery.hammer.js/)
-
-
 
 
 **Arborescence**
