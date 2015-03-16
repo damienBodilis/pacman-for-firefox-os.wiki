@@ -18,6 +18,13 @@ Cette API est le centre névralgique de l’application. Nous animons des images
 
 •Le menu– affichage et animation du menu
 
+**Hammer.js**
+
+Pour gérer la gestuelle de l'utilisateur nous avons utilisé la gestion d'événement du FrameWork **Hammer.js** notamment l'événement **drag**.
+
+
+[Hammer.js](https://github.com/EightMedia/jquery.hammer.js/)
+
 **API Audio**
 
 
